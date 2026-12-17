@@ -25,6 +25,7 @@ rapper -i rdfa -o turtle \
   -f 'xmlns:lexicog="http://www.w3.org/ns/lemon/lexicog#"' \
   -f 'xmlns:lexinfo="http://www.lexinfo.net/ontology/3.0/lexinfo#"' \
   -f 'xmlns:dct="http://purl.org/dc/terms/"' \
+  -f 'xmlns:cc="http://creativecommons.org/ns#"' \
   -f 'xmlns:oa="http://www.w3.org/ns/oa#"' \
   -f 'xmlns:dcam="http://purl.org/dc/dcam/"' \
   -f 'xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"' \

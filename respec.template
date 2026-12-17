@@ -10,6 +10,7 @@
     lexicog: http://www.w3.org/ns/lemon/lexicog#
     lexinfo: http://www.lexinfo.net/ontology/3.0/lexinfo#
     dct: http://purl.org/dc/terms/
+    cc: http://creativecommons.org/ns#
     oa: http://www.w3.org/ns/oa#
     dcam: http://purl.org/dc/dcam/
     rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
@@ -29,6 +30,7 @@
       // All config options at https://respec.org/docs/
       var respecConfig = {
         specStatus: "CG-DRAFT",
+        publishDate: "$date$",
         editors: [
 $for(editor)$
     {

@@ -137,6 +137,7 @@ reference.
 - [`extract-ontology.sh`](extract-ontology.sh) — runs the full build + extraction pipeline; see "The ontology (RDFa)" above.
 - [`examples/`](examples/) — the spec's examples as Turtle files, generated from `index.md`; [`add_diagrams.py`](add_diagrams.py), [`mermaid_lib.py`](mermaid_lib.py) draw their diagrams, and [`extract_examples.py`](extract_examples.py) writes them from the listings in the spec.
 - [`owl/frac.ttl`](owl/frac.ttl) — the ontology in Turtle, generated from `index.md` (see above).
+- [`public-review-2.md`](public-review-2.md) — the draft released for the second public review.
 - [`public-review-1.md`](public-review-1.md), [`index-old.md`](index-old.md), [`archive/`](archive/) — earlier drafts, kept for reference.
 - [`samples/`](samples/) — example datasets modelled with FrAC.
 - [`doc/`](doc/) — slides and papers from FrAC presentations.

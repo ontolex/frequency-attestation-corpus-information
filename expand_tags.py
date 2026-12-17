@@ -21,6 +21,7 @@ namespaces = {
         "lexicog": "http://www.w3.org/ns/lemon/lexicog#",
         "lexinfo": "http://www.lexinfo.net/ontology/3.0/lexinfo#",
         "dct": "http://purl.org/dc/terms/",
+        "cc": "http://creativecommons.org/ns#",
         "oa": "http://www.w3.org/ns/oa#",
         "dcam": "http://purl.org/dc/dcam/",
         }
