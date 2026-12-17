@@ -1,5 +1,5 @@
 ---
-title: The Ontolex Module for Frequency, Attestation and Corpus Information
+title: OntoLex Module for Frequency, Attestation and Corpus Information
 editor:
 - name: Christian Chiarcos
   companyURL: https://www.uni-augsburg.de/de/fakultaet/philhist/professuren/angewandte-computerlinguistik/
@@ -183,7 +183,7 @@ The empty prefix is used in the examples for their own resources. Other namespac
 
 ### Overview of the Module
 
-The following diagram depicts the OntoLex module for frequency, attestation and corpus information (_OntoLex-FrAC_). Boxes represent classes of the model. Arrows with filled heads represent object properties. Arrows with empty diamond heads represent [subclass](http://www.w3.org/2000/01/rdf-schema#subClassOf) relations.
+The following diagram depicts the OntoLex module for frequency, attestation and corpus information (_OntoLex-FrAC_). Boxes represent classes of the model. Arrows with filled heads represent object properties, arrows with hollow triangle heads represent [subclass](http://www.w3.org/2000/01/rdf-schema#subClassOf) relations, and the diamond on [member](http://www.w3.org/2000/01/rdf-schema#member) marks that a collocation is made up of observables.
 
 
 <figure id="overview-figure">
@@ -809,7 +809,7 @@ wsen:about a ontolex:LexicalEntry;
 
 ### Web Annotation
 
-The Ontolex Module for Frequency, Attestation and Corpus Information does not specify a vocabulary for annotating corpora or other data with lexical information, as this is being provided by the [Web Annotation Vocabulary](https://www.w3.org/TR/annotation-vocab/). The following description is non-normative as Web Annotation is defined in a separate W3C recommendation. The definitions below are reproduced and refined only insofar as domain and range declarations have been refined to our use case.
+The OntoLex Module for Frequency, Attestation and Corpus Information does not specify a vocabulary for annotating corpora or other data with lexical information, as this is being provided by the [Web Annotation Vocabulary](https://www.w3.org/TR/annotation-vocab/). The following description is non-normative as Web Annotation is defined in a separate W3C recommendation. The definitions below are reproduced and refined only insofar as domain and range declarations have been refined to our use case.
 
 In Web Annotation terminology, the annotated element is the ‘target’, the content of the annotation is the ‘body’, and the process and provenance of the annotation is expressed by properties of the [annotation](https://www.w3.org/TR/annotation-vocab/#annotation).
 
